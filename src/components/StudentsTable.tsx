@@ -6,9 +6,13 @@ import TableRow from "@mui/material/TableRow";
 import TableCell from "@mui/material/TableCell";
 import TableBody from "@mui/material/TableBody";
 
-import { students } from "@utils/students";
+import type { Student } from "@src/types/Student";
 
-export const StudentsTable = () => {
+interface StudentsTableProps {
+  students: Student[];
+}
+
+export const StudentsTable = ({ students }: StudentsTableProps) => {
   return (
     <TableContainer component={Paper}>
       <Table>
